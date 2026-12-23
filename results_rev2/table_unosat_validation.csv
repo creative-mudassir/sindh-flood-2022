@@ -1,0 +1,9 @@
+aoi,method,comparison,unosat_classes,ref_km2,map_km2,precision,recall,F1,IoU,OA
+train,CNN,flood water (outside permanent water),Flood Water,22.2,361.2,0.0512,0.8326,0.0964,0.0506,0.8768
+train,CNN,total water (UNOSAT flood + permanent water),Flood Water,292.0,610.7,0.4388,0.9177,0.5938,0.4222,0.8696
+train,MNDWI > 0,flood water (outside permanent water),Flood Water,22.2,413.6,0.048,0.8942,0.0911,0.0477,0.8591
+train,MNDWI > 0,total water (UNOSAT flood + permanent water),Flood Water,292.0,667.8,0.4104,0.9385,0.5711,0.3997,0.8536
+test,CNN,flood water (outside permanent water),Flood Water,503.6,744.6,0.5574,0.8242,0.6651,0.4982,0.8353
+test,CNN,total water (UNOSAT flood + permanent water),Flood Water,770.5,1010.1,0.6738,0.8833,0.7645,0.6187,0.8348
+test,MNDWI > 0,flood water (outside permanent water),Flood Water,503.6,739.5,0.5615,0.8244,0.668,0.5015,0.8374
+test,MNDWI > 0,total water (UNOSAT flood + permanent water),Flood Water,770.5,1004.6,0.6772,0.883,0.7665,0.6214,0.8367

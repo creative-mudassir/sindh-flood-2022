@@ -1,0 +1,5 @@
+aoi,year,pre_km2,peak_km2,post_km2,peak_over_pre,new_at_peak_km2,lost_at_peak_km2,persistent_pre_peak_km2,peak_still_water_post_km2,post_over_pre
+test,2021,185.3,257.3,298.4,1.39,72.8,0.7,184.6,232.1,1.61
+test,2022,187.8,1010.1,388.5,5.38,822.5,0.2,187.6,387.8,2.07
+train,2021,228.6,412.5,291.5,1.8,193.5,9.6,219.0,280.4,1.28
+train,2022,197.6,610.7,295.4,3.09,415.7,2.7,195.0,287.4,1.49

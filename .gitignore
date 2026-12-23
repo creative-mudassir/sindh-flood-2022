@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cache_rev2/
+external/
+run_log_rev2_*.txt
+paper/figures_rev3/
